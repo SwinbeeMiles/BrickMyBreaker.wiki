@@ -10,7 +10,14 @@ We are team Delta (Lab02_Team06) and we consist of three members who all hail fr
 ## Overview of the Gameplay
 The game is a generic brick breaker game that involves a single player only. It has no functional story due to its arcade-styled gameplay. The game uses simple touch control as the input in order to play the game. Due to this, the game will be targeted towards mobile devices as its target platform. It has a vibrant and simplistic graphical aesthetics in order to make the game accessible to users of all ages. Additionally, the game will feature cartoonish audio sound effects so that users will be able to complement the vibrant art direction.
 
-##  Gameplay
+## Game screens and flow
+The following image is the flowchart of how a player would interact with the game.
+
+![](https://user-images.githubusercontent.com/44116366/54741781-71859d80-4bfa-11e9-8b71-cd07210f3312.png)
+
+The functions are very straightforward which allows the user to start a game in a timely manner without any hassle. Furthermore, the game allows the user to check their highscore and their positioning in the online leaderboard.
+
+## Gameplay
 
 In this game the player can control a paddle which is used to bounce a metal ball upward. The player can only move the paddle horizontally and the paddle is placed near the bottom of the map.
 

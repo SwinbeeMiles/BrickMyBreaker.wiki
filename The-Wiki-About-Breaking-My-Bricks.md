@@ -12,7 +12,7 @@ The game is a generic brick breaker game that involves a single player only. It 
 
 ##  Gameplay
 
-In this game the player can control a paddle which is used to bounce a metal ball upward. The player can only move the paddle horizontally and the paddle is place near the bottom of the map.
+In this game the player can control a paddle which is used to bounce a metal ball upward. The player can only move the paddle horizontally and the paddle is placed near the bottom of the map.
 
 ![](https://user-images.githubusercontent.com/48273525/54741057-266a8b00-4bf8-11e9-9492-e1f96c19fba7.png)
 

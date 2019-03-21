@@ -17,6 +17,11 @@ The following image is the flowchart of how a player would interact with the gam
 
 The functions are very straightforward which allows the user to start a game in a timely manner without any hassle. Furthermore, the game allows the user to check their highscore and their positioning in the online leaderboard.
 
+## User Interface
+When the user starts the program, they will see the main menu screen and the main menu music will start playing. The main menu will consist of name of the game, play button, achievement button, settings button and leaderboard button. When the user press achievement, settings or leaderboard, the main menu will darken and a popup will appear showing their respective information which the user can close anytime. 
+
+When the user press play, the main menu will fade out and the game screen will take its place where the user can start playing. When the user starts playing the game music will start too and as the user get higher points, the music will start to get more intense. If the user loses the game, the music will stop and a small popup will appear asking if the user wants to retry otherwise they will be lead back to the main menu. 
+
 ## Gameplay
 
 In this game the player can control a paddle which is used to bounce a metal ball upward. The player can only move the paddle horizontally and the paddle is placed near the bottom of the map.

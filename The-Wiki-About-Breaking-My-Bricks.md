@@ -26,7 +26,7 @@ Also all bricks has chance to drop powerup items which the player can use the pa
 
 The image above is an example of the game. The grey circle is the metal ball and the red rectangle with black outline at the bottom is the paddle.
 
-As the player earn more points, the metal ball will move faster and the paddle become shorter. This will give the player some challenge as they need to move the paddle faster and more precise to bounce the metal ball upward. If the player fail to bounce the ball upward, it will be game over.
+As the player earn more points, the metal ball will move faster and the paddle become shorter. This will give the player some challenge as they need to move the paddle faster and more precise to bounce the metal ball upward. If the player fail to bounce the ball upward, it will be game over. The player could continue the game if they win a mini game. The mini game is a simple typing game. The player have to type 2 randomise sentence in less than 8 seconds. If they manage to complete the 2 sentences they can continue playing the game with the current scores or else game over.
 
 ## Assets
 The game utilizes a variety of assets in order to function and they are as follows:

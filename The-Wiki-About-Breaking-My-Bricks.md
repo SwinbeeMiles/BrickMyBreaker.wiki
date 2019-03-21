@@ -29,7 +29,7 @@ The mechanic of this game is pretty simple, the player have to use the paddle to
 
 Also all bricks has chance to drop powerup items which the player can use the paddle to pick it. There will be few different types of powerup items in this game. For example, slow motion which make everything slower for 5 seconds but the paddle will still move at normal speed. Other type of powerup such as penetration which allow the metal ball to hit more than 1 brick and freeze will freeze all the bricks so that grey brick that usually need 2-3 hit to break can be break by 1 hit.
 
-![](https://user-images.githubusercontent.com/48273525/54741979-04263c80-4bfb-11e9-8b0f-060448b01eb3.png)
+![](https://user-images.githubusercontent.com/48273525/54742442-6a5f8f00-4bfc-11e9-9963-2d1d19b221d1.png)
 
 The image above is an example of the game. The grey circle is the metal ball and the red rectangle with black outline at the bottom is the paddle.
 
